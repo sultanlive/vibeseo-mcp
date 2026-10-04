@@ -88,6 +88,16 @@ Then run `/mcp` inside Claude Code and authorize in the browser.
 
 ## Gemini CLI
 
+**Extension** (listed in the [Gemini CLI extensions gallery](https://geminicli.com/extensions/)) — installs the server plus usage guidance for the model:
+
+```bash
+gemini extensions install https://github.com/sultanlive/vibeseo-mcp
+```
+
+Then run `/mcp auth vibeseo` inside Gemini CLI and authorize in the browser.
+
+**Server only:**
+
 ```bash
 gemini mcp add --transport http vibeseo https://mcp.vibeseo.dev/mcp
 ```

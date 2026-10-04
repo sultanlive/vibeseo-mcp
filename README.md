@@ -91,7 +91,7 @@ Setup paths for each:
 - **Cursor** — one-click install via deeplink, or `~/.cursor/mcp.json`
 - **VS Code** — one-click install via deeplink, or `.vscode/mcp.json`
 - **Claude Code (CLI)** — `claude mcp add --transport http vibeseo https://mcp.vibeseo.dev/mcp`
-- **Gemini CLI** — `gemini mcp add --transport http vibeseo https://mcp.vibeseo.dev/mcp`
+- **Gemini CLI** — extension: `gemini extensions install https://github.com/sultanlive/vibeseo-mcp`, or server only: `gemini mcp add --transport http vibeseo https://mcp.vibeseo.dev/mcp`
 - **Codex CLI** — `codex mcp add vibeseo --url https://mcp.vibeseo.dev/mcp`
 - **Generic HTTP MCP client** — point at the URL, let it complete OAuth discovery
 

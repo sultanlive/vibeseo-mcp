@@ -1,0 +1,15 @@
+{
+  "name": "vibeseo",
+  "version": "0.1.4",
+  "description": "SEO by VibeSEO: keyword research, competitor and domain analysis, site audits, Search Console data and AI blog drafting via a hosted, OAuth-secured MCP server.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "vibeseo": {
+      "httpUrl": "https://mcp.vibeseo.dev/mcp",
+      "oauth": {
+        "enabled": true,
+        "scopes": ["mcp:tools", "offline_access"]
+      }
+    }
+  }
+}

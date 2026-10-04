@@ -2,6 +2,10 @@
 
 All notable changes to the VibeSEO MCP listing are recorded here. Versions match the records published to `registry.modelcontextprotocol.io`.
 
+## Unreleased
+
+- Add a Gemini CLI extension (`gemini-extension.json` + `GEMINI.md`): installs the remote server with OAuth and gives the model usage guidance. No change to the registry record.
+
 ## 0.1.4 — 2026-09-24
 
 - Add GitHub MCP Registry metadata under `_meta` (display name, tags, categories).
